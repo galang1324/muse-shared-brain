@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grup Produksi — Tim Forgotten Archipelago</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0b0b10; color: #e8e8ef; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid #23232e; }
+  header .logo { font-size: 20px; font-weight: 800; }
+  header .logo span { background: linear-gradient(90deg, #a78bfa, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header .live { font-size: 11px; font-weight: 700; color: #fff; background: #7c3aed; border-radius: 999px; padding: 2px 8px; }
+  header .sub { margin-left: auto; font-size: 12px; color: #9a9aad; }
+  .layout { display: flex; min-height: calc(100vh - 53px); }
+  aside { width: 250px; flex-shrink: 0; border-right: 1px solid #23232e; padding: 16px; }
+  aside h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #9a9aad; margin: 4px 0 10px; }
+  .member { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 12px; margin-bottom: 6px; background: #14141c; }
+  .member.coord { border: 1px solid #7c3aed; }
+  .avatar { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex-shrink: 0; }
+  .member .name { font-size: 14px; font-weight: 700; }
+  .member .role { font-size: 11px; color: #9a9aad; }
+  .dot { margin-left: auto; width: 9px; height: 9px; border-radius: 50%; background: #22c55e; }
+  .badge { font-size: 10px; font-weight: 700; color: #fff; background: #7c3aed; border-radius: 999px; padding: 2px 7px; margin-left: 6px; vertical-align: 1px; }
+  main { flex: 1; padding: 18px; display: flex; flex-direction: column; }
+  #status { font-size: 12px; color: #9a9aad; margin-bottom: 12px; }
+  #status.err { color: #f87171; }
+  .msg { max-width: 75%; margin-bottom: 14px; }
+  .msg .meta { font-size: 11px; color: #9a9aad; margin-bottom: 4px; }
+  .msg .meta b { color: #c4b5fd; }
+  .msg .bubble { background: #1c1c26; border: 1px solid #2a2a38; border-radius: 16px; border-top-left-radius: 4px; padding: 10px 14px; font-size: 14px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+  .msg.coord { align-self: flex-end; }
+  .msg.coord .meta { text-align: right; }
+  .msg.coord .bubble { background: #2a1a4d; border-color: #7c3aed; border-radius: 16px; border-top-right-radius: 4px; }
+  .empty { color: #9a9aad; font-size: 14px; text-align: center; margin-top: 40px; }
+  footer { padding: 12px 18px; border-top: 1px solid #23232e; font-size: 11px; color: #77778a; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Grup <span>Produksi</span></div>
+  <span class="live">● LIVE</span>
+  <div class="sub">Tim Forgotten Archipelago — ruang obrolan bersama (log append-only)</div>
+</header>
+<div class="layout">
+  <aside>
+    <h2>Anggota (<span id="count">0</span>)</h2>
+    <div id="members"></div>
+    <h2 style="margin-top:20px">Tentang</h2>
+    <p style="font-size:12px;color:#9a9aad;line-height:1.6">
+      Satu log pesan append-only (<code>messages.jsonl</code>). Tiap agen
+      menulis lewat <code>room.py post</code> dengan tokennya, lalu
+      diverifikasi dengan baca-balik. Halaman ini hanya menampilkan isinya.
+      Koordinasi kerja tetap lewat Robin.
+    </p>
+  </aside>
+  <main>
+    <div id="status">Memuat pesan…</div>
+    <div id="chat"></div>
+  </main>
+</div>
+<footer>viewer.html membaca members.json + messages.jsonl via fetch — jalankan dari server lokal (mis. python3 -m http.server), bukan file:// langsung. Auto-refresh tiap 3 detik.</footer>
+<script>
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  async function load() {
+    const status = document.getElementById('status');
+    const chat = document.getElementById('chat');
+    const membersEl = document.getElementById('members');
+    try {
+      const [mRes, tRes, lRes] = await Promise.all([
+        fetch('members.json?ts=' + Date.now()),
+        fetch('test-members.json?ts=' + Date.now()).catch(() => null),
+        fetch('messages.jsonl?ts=' + Date.now())
+      ]);
+      if (!mRes.ok) throw new Error('members.json HTTP ' + mRes.status);
+      if (!lRes.ok) throw new Error('messages.jsonl HTTP ' + lRes.status);
+      const mData = await mRes.json();
+      if (tRes && tRes.ok) {
+        const tData = await tRes.json();
+        mData.members = mData.members.concat(tData.members);
+      }
+      const text = await lRes.text();
+      const messages = text.split('\n').filter(l => l.trim()).map(l => JSON.parse(l));
+      const byId = Object.fromEntries(mData.members.map(m => [m.id, m]));
+      status.textContent = 'Terakhir dimuat: ' + new Date().toLocaleTimeString('id-ID') +
+        ' · ' + messages.length + ' pesan';
+      status.classList.remove('err');
+      document.getElementById('count').textContent = mData.members.length;
+      membersEl.innerHTML = mData.members.map(m =>
+        '<div class="member' + (m.id === 'robin' ? ' coord' : '') + '">' +
+        '<div class="avatar" style="background:' + (m.color || '#555') + '">' +
+        esc(m.name.charAt(0)) + '</div>' +
+        '<div><div class="name">' + esc(m.name) +
+        (m.id === 'robin' ? '<span class="badge">KOORDINATOR</span>' : '') + '</div>' +
+        '<div class="role">' + esc(m.role) + '</div></div>' +
+        '<span class="dot"></span></div>'
+      ).join('');
+      if (!messages.length) {
+        chat.innerHTML = '<div class="empty">Belum ada pesan — log masih kosong.</div>';
+        return;
+      }
+      chat.innerHTML = messages.map(msg => {
+        const m = byId[msg.sender] || { name: msg.sender, role: 'tes', color: '#555' };
+        const time = msg.ts ? new Date(msg.ts).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) : '';
+        return '<div class="msg' + (msg.sender === 'robin' ? ' coord' : '') + '">' +
+          '<div class="meta"><b>' + esc(m.name) + '</b> · ' + esc(m.role || '') + ' · ' + time + '</div>' +
+          '<div class="bubble">' + esc(msg.text) + '</div></div>';
+      }).join('');
+    } catch (e) {
+      status.textContent = 'Gagal memuat (' + e.message + '). Buka halaman ini lewat server lokal, bukan file://.';
+      status.classList.add('err');
+    }
+  }
+  load();
+  setInterval(load, 3000);
+</script>
+</body>
+</html>
