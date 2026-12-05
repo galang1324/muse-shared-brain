@@ -1,0 +1,2 @@
+# JANGAN DIBAGIKAN — file tes penjaga (isi palsu)
+GEMINI_API_KEY=sk-fake-1234567890abcdef
