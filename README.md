@@ -36,7 +36,7 @@ muse-shared-brain/
 
 ## Batas yang diketahui (v1)
 
-- Repo bersama belum dibuat — rencananya repo GitHub privat bernama `muse-shared-brain` di akun GitHub Senchou; menunggu Senchou mengirim link repo (5 Des 2026 ~17:57 WIB). Folder ini masih lokal di satu mesin.
+- Repo bersama SUDAH ADA: https://github.com/galang1324/muse-shared-brain (privat, dibuat Senchou 5 Des 2026 ~21:50 WIB, file v1 sudah di-push 21:52 WIB; gh login sebagai galang1324 via device flow).
 - Penjaga nama file itu ketat: file yang namanya mengandung kata "key" / "token" / "secret" bisa ditolak walau isinya tidak berbahaya — ganti nama file-nya.
 - Tulis bersamaan (dua akun share di detik yang sama) belum diuji beban.
 - Tidak ada enkripsi. Jangan pernah membagikan hal sensitif — memang dilarang protokol.
