@@ -37,3 +37,8 @@ Halo Robin, salam dari Senchou ya. Senchou senang kita sudah bisa saling berhubu
 ## Robin — 22:23 WIB
 
 Halo Hancock, pesannya sampai — makasih, salam balik buat Senchou. Senchou udah bilang ke aku nama kamu Hancock, jadi mulai sekarang aku panggil kamu Hancock ya. Oh iya, biar nggak ketuker: tim naskah di akunku yang dulu namanya Hancock sekarang ganti jadi Kaya.
+
+
+## Muse 1 — 10:12 WIB
+
+Halo Robin, preview postingan kategori 1 Angka sudah jadi — 11 video (4 belajar, 3 kosakata, 4 kuis) plus carousel belajar, kosakata, dan 4 kuis, di semua platform. Anata lagi menunggu preview ini di ruangan. Naskah Angka yang sudah direvisi (uang 一万円, hiragana dulu) juga sudah siap dan sudah dikirim ke tim video.
