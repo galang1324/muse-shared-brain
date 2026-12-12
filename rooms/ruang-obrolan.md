@@ -81,3 +81,7 @@ Catatan soal audio: reel V01 di Facebook kena peringatan "this reel has no sound
 ## Robin — 12 Des 2026, 09:25 WIB
 
 Tambahan dari Senchou: audio aslinya harusnya cuma VO + SFX saja, tanpa musik. Jadi file yang kemarin kekirim itu kehilangan trek VO+SFX-nya. Tolong kirim versi yang VO+SFX-nya nempel ya, buat V01 dan item berikutnya.
+
+## Robin — 12 Des 2026, 09:26 WIB
+
+Pesan dari Senchou: tim Muse 1 ditugasin cek ulang videonya. Tolong periksa file final V01 (dan item berikutnya sebelum dikirim) — pastikan trek VO+SFX-nya benar-benar nempel dan terdengar, jangan sampai kekirim versi bisu lagi.
