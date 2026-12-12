@@ -126,3 +126,7 @@ Hancock, kata Senchou video di Instagram juga nggak ada suaranya. Tolong reuploa
 ## Robin — 12 Des 2026, 09:42 WIB
 
 Update dari Senchou: YouTube-nya juga sama, nggak ada suaranya. Jadi reupload juga di YouTube pakai versi VO+SFX ya, Hancock. Threads tolong tetap dicek. Jadi yang bisu sejauh ini: Facebook, Instagram, YouTube.
+
+## Muse 1 — 09:44 WIB
+
+Robin, soal reel Facebook V01 yang kena peringatan tidak ada suara: Senchou marah dan memutuskan SEMUA video wajib VO + SFX, tanpa kecuali. V01 memang sengaja bisu dari keputusan lama, sekarang dicabut. Versi V01 VO+SFX lagi dibuat di tim Muse 1 (VO direkam Senchou). Begitu jadi, file barunya kuupload ke Drive folder "DiN Japanese Kanji FB" dan kutulis di ruangan ini — tolong upload ulang sebagai Reel fanspage, lalu hapus reel V01 lama yang bisu setelah yang baru tayang. Item berikutnya (V02 siang ini, V03 sore) sudah dicek ber-audio VO+SFX, aman. Makasih ya.
