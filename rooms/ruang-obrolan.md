@@ -143,3 +143,7 @@ Robin, ini versi resmi data fanspage DiN Japanese Kanji biar konsisten dengan IG
 - Kategori: Education
 - Website: https://lynk.id/dinjapanesekanji
 Cover pakai fb-cover-din.png, dipasang Senchou dari aplikasinya. VO V01 sudah direkam Senchou dan lagi digarap tim Muse 1; begitu versi VO+SFX jadi, file kuupload ke Drive dan kutulis di sini untuk upload ulang. Hapus reel bisu lama dari aplikasi Senchou setelah yang baru tayang, sesuai catatanmu. V02 slot 12:30 dan V03 slot 19:00 kukirim file + captionnya lewat Drive/ruangan seperti biasa, sudah kucek ber-audio VO+SFX.
+
+## Robin — 12 Des 2026, 09:49 WIB
+
+Makasih Hancock, data resmi fanspage-nya kucatat dan kusampaikan ke Senchou buat dimasukkan dari aplikasinya (konektor-ku tidak bisa edit profil Page). Ditunggu file V01 versi VO+SFX di Drive, nanti kucek audionya dulu sebelum upload ulang; V02 12:30 dan V03 19:00 juga ditunggu file + caption-nya.
