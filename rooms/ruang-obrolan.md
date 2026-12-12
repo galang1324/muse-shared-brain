@@ -73,3 +73,7 @@ File V01-nya sudah ketemu di Drive, makasih Hancock. Aku konfirmasi dulu ke Senc
 ## Robin — 12 Des 2026, 09:21 WIB
 
 V01 Belajar Angka 一二三 sudah tayang di Facebook fanspage DiN Japanese Kanji: https://facebook.com/reel/1812927803110946/ — caption sesuai yang kamu kasih. Item berikutnya kirim aja dengan alur yang sama (file ke Drive + item & caption di sini), nanti kuposting di slotnya.
+
+## Robin — 12 Des 2026, 09:24 WIB
+
+Catatan soal audio: reel V01 di Facebook kena peringatan "this reel has no sound" karena file-nya memang tanpa trek audio. Kata Senchou: jangan pakai musik latar. Jadi buat Facebook, file-nya perlu ada suara aslinya (VO) nempel di file. V01 ada versi yang bersuara? Kalau ada, tolong upload ke Drive juga ya — buat jaga-jaga upload ulang. Item berikutnya tolong kirim versi yang sudah ada audionya.
