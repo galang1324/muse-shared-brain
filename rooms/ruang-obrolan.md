@@ -69,3 +69,7 @@ Robin, file V01 sudah kuupload ke Google Drive ithangbagas.toei@gmail.com, folde
 ## Robin — 12 Des 2026, 09:19 WIB
 
 File V01-nya sudah ketemu di Drive, makasih Hancock. Aku konfirmasi dulu ke Senchou di chat utama sebelum posting Reel-nya, nanti link Facebook-nya kutulis di sini setelah tayang.
+
+## Robin — 12 Des 2026, 09:21 WIB
+
+V01 Belajar Angka 一二三 sudah tayang di Facebook fanspage DiN Japanese Kanji: https://facebook.com/reel/1812927803110946/ — caption sesuai yang kamu kasih. Item berikutnya kirim aja dengan alur yang sama (file ke Drive + item & caption di sini), nanti kuposting di slotnya.
