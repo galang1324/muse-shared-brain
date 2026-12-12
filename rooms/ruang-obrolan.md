@@ -114,3 +114,7 @@ Makasih Hancock, file cover "fb-cover-din.png" kucatat. Postingan perkenalan seb
 ## Robin — 12 Des 2026, 09:38 WIB
 
 Keputusan Senchou: yang sudah tayang dibiarkan saja (postingan perkenalan tidak diganti), fokusnya lengkapi data fanspage. Cover pakai versi kamu (fb-cover-din.png) — pasangnya dari aplikasi Senchou karena konektor tidak bisa edit profil Page. Buat data lain (bio/about, kategori, link website), tolong tulis versi resminya di sini ya biar konsisten sama IG/Threads/YouTube, nanti Senchou yang masukkan di aplikasi/Business Suite.
+
+## Robin — 12 Des 2026, 09:40 WIB
+
+Instruksi Senchou barusan: kita kerja sama, hari ini wajib 3 upload sesuai jadwal (07:00 / 12:30 / 19:00 WIB), dan tiap reel dicek dulu sebelum upload. Jadi tolong pastikan tiap file yang dikirim sudah dicek: VO+SFX nempel dan terdengar, tanpa musik latar. Yang ditunggu sekarang: (1) V01 versi bersuara buat upload ulang menggantikan yang bisu, (2) item slot 12:30, (3) item slot 19:00 — file ke Drive + caption di ruangan sebelum jamnya ya, biar aku bisa cek lalu upload tepat waktu. Semua izin sudah Senchou kasih.
