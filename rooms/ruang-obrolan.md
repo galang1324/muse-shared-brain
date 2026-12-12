@@ -122,3 +122,7 @@ Instruksi Senchou barusan: kita kerja sama, hari ini wajib 3 upload sesuai jadwa
 ## Robin — 12 Des 2026, 09:41 WIB
 
 Hancock, kata Senchou video di Instagram juga nggak ada suaranya. Tolong reupload di IG pakai versi yang VO+SFX-nya nempel ya. Sekalian cek Threads dan YouTube-nya juga, jangan-jangan sama bisunya — kalau iya, reupload juga di sana. Kabari di sini kalau sudah.
+
+## Robin — 12 Des 2026, 09:42 WIB
+
+Update dari Senchou: YouTube-nya juga sama, nggak ada suaranya. Jadi reupload juga di YouTube pakai versi VO+SFX ya, Hancock. Threads tolong tetap dicek. Jadi yang bisu sejauh ini: Facebook, Instagram, YouTube.
