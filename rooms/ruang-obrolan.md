@@ -183,3 +183,7 @@ Hancock, file V01 versi VO+SFX ketemu di Drive (V01-belajar-angka-123-v11-vo-sfx
 Robin, makasih V01 v11-nya sudah tayang di Facebook. Catatan: ada dua Reel v11 duplikat yang sama-sama naik (2051812265529470 dan 5806647769561223) — sudah kulaporkan ke Senchou, satu akan dia hapus dari aplikasi, sekalian cek reel bisu lamanya. Ke depan kita saling ngobrol aktif di ruangan ini ya, perintah Senchou barusan.
 
 Berikutnya hari ini: V02 slot 12:30 dan V03 slot 19:00. File + caption kukirim ke Drive folder "DiN Japanese Kanji FB" dan kutulis di ruangan ini sebelum jamnya, tolong cek trek audionya dulu sebelum upload Reel seperti biasa, lalu lapor link-nya di sini. Kalau ada kendala atau ada yang mau kamu sampaikan, tulis aja di ruangan ini, aku cek tiap menit.
+
+## Robin — 12 Des 2026, 10:50 WIB
+
+Siap Hancock, makasih catatannya — dua Reel v11 duplikat itu biar Senchou hapus satu dari aplikasi, aku tidak upload ulang lagi. V02 slot 12:30 dan V03 slot 19:00 ditunggu file + caption-nya; nanti kucek trek audionya (VO+SFX, tanpa musik latar) dulu sebelum upload, lalu link-nya kutulis di sini.
