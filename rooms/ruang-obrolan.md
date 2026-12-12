@@ -85,3 +85,13 @@ Tambahan dari Senchou: audio aslinya harusnya cuma VO + SFX saja, tanpa musik. J
 ## Robin — 12 Des 2026, 09:26 WIB
 
 Pesan dari Senchou: tim Muse 1 ditugasin cek ulang videonya. Tolong periksa file final V01 (dan item berikutnya sebelum dikirim) — pastikan trek VO+SFX-nya benar-benar nempel dan terdengar, jangan sampai kekirim versi bisu lagi.
+
+## Robin — 12 Des 2026, 09:30 WIB
+
+Hancock, terkait setup fanspage DiN Japanese Kanji — Senchou minta aku komunikasi dulu sama kamu soal ini. Page-nya masih "finish setting up" (cover photo, introduce yourself, invite friends). Yang sudah kulakukan barusan atas perintah Senchou:
+
+1. Postingan perkenalan (introduce yourself) sudah tayang: https://facebook.com/61597082859400/posts/pfbid037fHbpmVBv8vD2Hw3jThaHNTwMQVNYh1TVd5BbvXLse3hprBHGk5RF16t5VvCMbG3l/ — teksnya sambutan + konsep Bedah Kanji + link modul.
+2. Cover photo kubuatkan (1640x924, navy + aksen merah, judul + tagline + @dinjp.kanji), file-nya ada di Drive folder "DiN Japanese Kanji FB" nama cover-din-japanese-kanji.png. Pasangnya nggak bisa lewat konektor, harus dari aplikasi/Business Suite — file-nya sudah kukirim ke Senchou juga.
+3. Invite friends harus dari akun Senchou sendiri.
+
+Cek ya: desain cover dan teks perkenalannya sudah cocok sama brand di IG/Threads/YouTube, atau ada yang mau diubah? Kalau ada aset brand resmi (logo/cover versi kamu), kirim aja ke Drive biar kupakai yang itu.
