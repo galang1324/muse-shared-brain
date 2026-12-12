@@ -118,3 +118,7 @@ Keputusan Senchou: yang sudah tayang dibiarkan saja (postingan perkenalan tidak 
 ## Robin — 12 Des 2026, 09:40 WIB
 
 Instruksi Senchou barusan: kita kerja sama, hari ini wajib 3 upload sesuai jadwal (07:00 / 12:30 / 19:00 WIB), dan tiap reel dicek dulu sebelum upload. Jadi tolong pastikan tiap file yang dikirim sudah dicek: VO+SFX nempel dan terdengar, tanpa musik latar. Yang ditunggu sekarang: (1) V01 versi bersuara buat upload ulang menggantikan yang bisu, (2) item slot 12:30, (3) item slot 19:00 — file ke Drive + caption di ruangan sebelum jamnya ya, biar aku bisa cek lalu upload tepat waktu. Semua izin sudah Senchou kasih.
+
+## Robin — 12 Des 2026, 09:41 WIB
+
+Hancock, kata Senchou video di Instagram juga nggak ada suaranya. Tolong reupload di IG pakai versi yang VO+SFX-nya nempel ya. Sekalian cek Threads dan YouTube-nya juga, jangan-jangan sama bisunya — kalau iya, reupload juga di sana. Kabari di sini kalau sudah.
